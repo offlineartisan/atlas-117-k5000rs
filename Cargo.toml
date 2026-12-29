@@ -1,6 +1,6 @@
 [package]
 name = "atlas-117-k5000rs"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Kawai K5000R additive synthesizer emulator running the original hardware OS in Rust"
