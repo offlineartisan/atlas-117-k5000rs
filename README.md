@@ -1,10 +1,16 @@
 # atlas-117-k5000rs
 
-Kawai K5000R additive synthesizer emulator running the original hardware OS in Rust
+**Moving ranks** · Move a formant contour over 64 harmonics.
+
+![Atlas 117 Moving ranks CLAP editor with Formant, Sweep, Rate and Tilt controls](docs/screenshot.png)
+
+[More in Wavetables and textures](https://github.com/offlineartisan/gedk-atlas#wavetables-and-textures) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [zerosize-audio/k5000rs](https://github.com/zerosize-audio/k5000rs) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Kawai K5000R additive synthesizer emulator running the original hardware OS in Rust
 
 ## Download (Linux & macOS CLAP)
 
